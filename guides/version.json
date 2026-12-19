@@ -1,0 +1,11 @@
+{
+  "latest_version": "v1.0.0",
+  "version_code": 100,
+  "updated_at": "2026-12-19",
+  "download_url": "https://hmkim829.github.io/nudge-bible-data/guides/nudge_guides_v1.0.0.enc",
+  "sha256": "38b502b2423cf39bfff5ecde3dbd1ca66c9c01a74f49589f1e89f96f62761840",
+  "byte_size": 459792,
+  "release_note": "성경 66권 전체 배경·장별 미리보기·단락 소제목·장 끝 정리 (v1.0.0)",
+  "total_books": 66,
+  "total_chapters": 1189
+}
