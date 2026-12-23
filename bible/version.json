@@ -1,9 +1,9 @@
 {
-  "latest_version": "v1.0.56",
-  "version_code": 156,
-  "updated_at": "2026-12-14",
-  "download_url": "https://hmkim829.github.io/nudge-bible-data/bible/nudge_ai_v1.0.56.enc",
-  "release_note": "마태복음 1장 1절·창세기 2장 2절 표현 정제 및 피드백 반영 (v1.0.56)",
+  "latest_version": "v1.0.57",
+  "version_code": 157,
+  "updated_at": "2026-12-23",
+  "download_url": "https://hmkim829.github.io/nudge-bible-data/bible/nudge_ai_v1.0.57.enc",
+  "release_note": "열왕기상 5~6장·창 1:2·창 15:16·롬 1:1·마 2:1 표현 정제, 성경 전체 규빗 현대 단위 병기 및 고어 '전갈' 현대화 (v1.0.57)",
   "total_books": 66,
   "total_chapters": 1189,
   "total_verses": 31102
